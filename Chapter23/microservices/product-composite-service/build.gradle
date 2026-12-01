@@ -15,7 +15,7 @@ java {
 }
 
 ext {
-    springCloudVersion = '2025.1.4'
+    springCloudVersion = '2025.1.5'
     resilience4jVersion = '2.4.0'
 }
 repositories {
