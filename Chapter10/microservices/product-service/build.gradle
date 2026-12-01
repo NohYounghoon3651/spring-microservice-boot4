@@ -15,7 +15,7 @@ java {
 
 ext {
     mapstructVersion = '1.6.3'
-    springCloudVersion = '2025.1.4'
+    springCloudVersion = '2025.1.5'
 }
 
 repositories {
